@@ -1,0 +1,23 @@
+
+> todo-frontend@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.35
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+Failed to compile.
+
+./src/app/login/page.tsx:12:18
+Type error: Property 'isLoading' does not exist on type 'AuthContextType'.
+
+[0m [90m 10 |[39m   [36mconst[39m [password[33m,[39m setPassword] [33m=[39m useState([32m''[39m)[33m;[39m[0m
+[0m [90m 11 |[39m   [36mconst[39m [error[33m,[39m setError] [33m=[39m useState([32m''[39m)[33m;[39m[0m
+[0m[31m[1m>[22m[39m[90m 12 |[39m   [36mconst[39m { login[33m,[39m isLoading } [33m=[39m useAuth()[33m;[39m[0m
+[0m [90m    |[39m                  [31m[1m^[22m[39m[0m
+[0m [90m 13 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m[0m
+[0m [90m 14 |[39m[0m
+[0m [90m 15 |[39m   [36mconst[39m handleSubmit [33m=[39m [36masync[39m (e[33m:[39m [33mReact[39m[33m.[39m[33mFormEvent[39m) [33m=>[39m {[0m
+Next.js build worker exited with code: 1 and signal: null

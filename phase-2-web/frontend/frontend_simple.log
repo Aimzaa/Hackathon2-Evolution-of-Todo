@@ -1,0 +1,66 @@
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3005
+  - Environments: .env.local
+  - Experiments (use with caution):
+    · turbo
+
+ ✓ Starting...
+ ⚠ Invalid next.config.js options detected: 
+ ⚠     Expected object, received boolean at "experimental.turbo"
+ ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+ ✓ Ready in 56.5s
+ ○ Compiling / ...
+The user aborted a request.
+
+Retrying 1/3...
+ ✓ Compiled / in 56.9s (519 modules)
+ GET / 200 in 59715ms
+ ✓ Compiled in 3.1s (263 modules)
+ ✓ Compiled in 802ms (249 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.5s (499 modules)
+ GET / 404 in 3594ms
+ GET /_next/static/css/app/layout.css?v=1770218866864 404 in 519ms
+ GET /_next/static/media/e4af272ccee01ff0-s.p.woff2 404 in 532ms
+ GET /_next/static/chunks/main-app.js?v=1770218866864 404 in 428ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 377ms
+ GET /_next/static/chunks/app/layout.js 404 in 348ms
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 6.5s (701 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 7550ms
+ ○ Compiling / ...
+ ✓ Compiled / in 598ms (287 modules)
+ ⨯ TypeError: Cannot read properties of undefined (reading 'clientModules')
+    at /mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:40:25679
+    at /mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/server/lib/trace/tracer.js:191:62
+    at /mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/server/lib/trace/tracer.js:140:36
+    at NoopContextManager.with (/mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:7062)
+    at ContextAPI.with (/mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:518)
+    at NoopTracer.startActiveSpan (/mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:18093)
+    at ProxyTracer.startActiveSpan (/mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:18854)
+    at /mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/server/lib/trace/tracer.js:122:103
+    at NoopContextManager.with (/mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:7062)
+    at ContextAPI.with (/mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/compiled/@opentelemetry/api/index.js:1:518)
+    at NextTracerImpl.trace (/mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/server/lib/trace/tracer.js:122:28)
+    at /mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/server/lib/trace/tracer.js:191:31
+    at ne (/mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:42:1678)
+    at async doRender (/mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/server/base-server.js:1427:30)
+    at async cacheEntry.responseCache.get.routeKind (/mnt/e/Hackathon 2 Todo-App/Evolution-of-Todo/phase-2-web/frontend/node_modules/next/dist/server/base-server.js:1588:28) {
+  page: '/'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1189ms (723 modules)
+ GET / 500 in 2898ms
+ GET / 200 in 822ms
+ ○ Compiling /_not-found ...
+ GET / 200 in 855ms
+ ✓ Compiled /_not-found in 1280ms (726 modules)
+ GET /_next/static/css/app/layout.css?v=1770219313282 404 in 929ms
+ GET /_next/static/chunks/main-app.js?v=1770219313282 404 in 1020ms
+ GET /_next/static/media/e4af272ccee01ff0-s.p.woff2 404 in 1014ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 932ms
+ GET /_next/static/chunks/app/page.js 404 in 130ms
+ GET /_next/static/chunks/app/layout.js 404 in 94ms
+ GET /_next/static/css/app/layout.css?v=1770219313282 404 in 134ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 125ms
+[?25h

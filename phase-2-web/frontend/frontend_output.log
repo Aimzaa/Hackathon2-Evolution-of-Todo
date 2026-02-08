@@ -1,0 +1,16 @@
+
+> todo-frontend@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3001
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 54s
+ ○ Compiling / ...
+ ✓ Compiled / in 87.9s (1245 modules)
+ ✓ Compiled in 4.6s (586 modules)
+ ✓ Compiled in 969ms (572 modules)
+[?25h

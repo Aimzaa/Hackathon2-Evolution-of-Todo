@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "neon": {
+      "command": "npx",
+      "args": ["@neondatabase/mcp-server"],
+      "env": {
+        "NEON_API_KEY": "napi_ni8a3z4ov7shmvfr2a2zmd1gsk37hlwwgsym4a678p9d86mz6waht2ubfgea46xk"
+      }
+    }
+  }
+}
